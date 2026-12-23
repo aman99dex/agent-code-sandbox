@@ -1,4 +1,4 @@
-# agent-code-sandbox
+# Agent Code Sandbox: run AI-generated Python safely in gVisor
 
 Runs Python written by an AI agent in a throwaway [gVisor](https://gvisor.dev) container: no
 network, no host files, hard limits on time, memory, processes, disk and output. Returns one JSON
@@ -110,3 +110,9 @@ both. If start-up matters, a pool of pre-started containers is the next step.
 ## Read more
 
 [`docs/WHAT_BROKE.md`](docs/WHAT_BROKE.md) · [`docs/adr/`](docs/adr/) · [`LEARN.md`](LEARN.md), the project taught from zero
+
+## Related projects
+
+- [durable-agent-team](https://github.com/aman99dex/durable-agent-team): agents that survive crashes, on Temporal and LangGraph
+- [postgres-mcp-raw](https://github.com/aman99dex/postgres-mcp-raw): Postgres MCP server in Go with no SDK
+- [agent-approval-gate](https://github.com/aman99dex/agent-approval-gate): human approval before an agent does anything risky
