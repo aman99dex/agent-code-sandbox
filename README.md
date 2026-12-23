@@ -118,3 +118,7 @@ both. If start-up matters, a pool of pre-started containers is the next step.
 - [durable-agent-team](https://github.com/aman99dex/durable-agent-team): agents that survive crashes, on Temporal and LangGraph
 - [postgres-mcp-raw](https://github.com/aman99dex/postgres-mcp-raw): Postgres MCP server in Go with no SDK
 - [agent-approval-gate](https://github.com/aman99dex/agent-approval-gate): human approval before an agent does anything risky
+
+## License
+
+[MIT](LICENSE).
