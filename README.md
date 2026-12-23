@@ -1,3 +1,5 @@
+<img src="docs/banner.svg" width="100%" alt="Agent Code Sandbox. AI-written code runs inside gVisor: it cannot reach the network or your files, and only the result comes out.">
+
 # Agent Code Sandbox: run AI-generated Python safely in gVisor
 
 Runs Python written by an AI agent in a throwaway [gVisor](https://gvisor.dev) container: no
